@@ -21,7 +21,7 @@ This project explores Airbnb market trends across three major Indian markets. It
 | Description | Details |
 |---|---|
 | Markets Covered | Delhi-NCR, Mumbai, Pune |
-| Total Listings | 240 |
+| Total Listings | 237 |
 | Data Source | Doorstep Analytics |
 | Currency | INR |
 | Dataset Type | Sample Airbnb Listings |
@@ -42,7 +42,7 @@ This project explores Airbnb market trends across three major Indian markets. It
 
 | KPI | Value |
 |---|---:|
-| Total Listings | 240 |
+| Total Listings | 237 |
 | Average Nightly Price | ₹5,832 |
 | Average Rating | 4.61 |
 | Average Available Days | 263.21 |
