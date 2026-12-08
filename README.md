@@ -1,83 +1,80 @@
 # Airbnb-India-Market-Intelligence
 
-Airbnb India Market Intelligence Dashboard
+An end-to-end data analytics project analysing Airbnb listings across **Delhi-NCR, Mumbai, and Pune** using Python and Microsoft Power BI.
 
-Project Overview
+---
 
-An end-to-end data analytics project analysing Airbnb listings across three Indian markets: Delhi-NCR, Mumbai, and Pune.
+## 1. Project Overview
 
-The project explores pricing patterns, room types, listing distribution, ratings, and calendar availability through Python analysis and an interactive Power BI dashboard.
+This project explores Airbnb market trends across three major Indian markets. It focuses on pricing patterns, room types, listing distribution, customer ratings, and calendar availability through data analysis and an interactive Power BI dashboard.
 
-Project Objectives
+## 2. Project Objectives
 
-Compare average nightly prices across markets.
+1. Compare average nightly prices across markets.
+2. Analyse pricing based on room types.
+3. Understand listing distribution across markets.
+4. Compare calendar availability.
+5. Identify key market trends and insights through data visualisation.
 
-Analyse pricing by room type.
+## 3. Dataset Information
 
-Understand listing distribution.
+| Description | Details |
+|---|---|
+| Markets Covered | Delhi-NCR, Mumbai, Pune |
+| Total Listings | 240 |
+| Data Source | Doorstep Analytics |
+| Currency | INR |
+| Dataset Type | Sample Airbnb Listings |
 
-Compare calendar availability.
+**Note:** The datasets were collected on different dates. The sample contains 80 listings per market and should not be considered a complete representation of Airbnb listings in these markets.
 
-Identify key market insights using data visualisation.
+## 4. Tools & Technologies
 
-Dataset
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook / Google Colab
+- Microsoft Power BI
 
-Markets: Delhi-NCR, Mumbai, Pune
+## 5. Dashboard KPIs
 
-Total listings: 240 sample listings
+| KPI | Value |
+|---|---:|
+| Total Listings | 240 |
+| Average Nightly Price | ₹5,832 |
+| Average Rating | 4.61 |
+| Average Available Days | 263.21 |
 
-Source: Doorstep Analytics sample datasets
+## 6. Key Market Insights
 
-Currency: INR
+1. **Mumbai Leads in Pricing:** Mumbai has the highest average nightly price at ₹7,797.66.
+2. **Entire Homes Dominate:** Entire homes/flats account for 168 listings, representing 70% of the sample.
+3. **Pune Leads in Availability:** Pune has the highest average availability at 270.15 days.
 
-Note: The datasets were collected on different dates, and the sample is not a complete representation of all Airbnb listings in these markets.
+## 7. Dashboard Features
 
-Tools & Technologies
+- Interactive Market Filter
+- Room Type Filter
+- Price Range Filter
+- Reset Filters Button
+- Average Nightly Price by Market
+- Listing Mix by Room Type
+- Average Price by Room Type and Market
+- Average Available Days by Market
+- Key Market Insights
 
-Python
+## 8. Project Files
 
-Pandas and NumPy
+| File | Description |
+|---|---|
+| `Airbnb_India_Dashboard.pbix` | Interactive Power BI dashboard |
+| `Airbnb_India_Cleaned_Data.csv` | Cleaned dataset used for analysis |
+| `Airbnb_India_Raw_Data.csv` | Original combined dataset |
+| `README.md` | Project documentation |
 
-Matplotlib and Seaborn
 
-Jupyter Notebook / Google Colab
+---
 
-Microsoft Power BI
-
-Dashboard KPIs
-
-Total Listings: 240
-
-Average Nightly Price: ₹5,832
-
-Average Rating: 4.61
-
-Average Available Days: 263.21
-
-Key Insights
-
-Mumbai has the highest average nightly price at ₹7,797.66.
-
-Entire homes/flats account for 70% of the sample listings.
-
-Pune has the highest average availability at 270.15 days.
-
-Dashboard Features
-
-Interactive Market filter
-
-Room Type filter
-
-Price Range filter
-
-Reset Filters button
-
-Market pricing comparison
-
-Room type distribution
-
-Price comparison by room type and market
-
-Availability comparison
-
-Key Market Insights
+*This project was developed for data analytics learning and portfolio demonstration.*
